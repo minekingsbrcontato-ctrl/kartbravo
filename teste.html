@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KartBravo: seja testador na Google Play</title>
+<meta name="description" content="Entre no teste fechado do KartBravo na Google Play e jogue antes do lançamento.">
+<style>
+  :root { --bg:#0b0d12; --card:#141821; --ink:#e9ecf2; --dim:#9aa3b2; --accent:#e62b21; --line:#262c38; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:640px; margin:0 auto; padding:48px 16px; text-align:center; }
+  h1 { font-size:2.6rem; letter-spacing:.04em; margin:0; } h2 { font-size:1.25rem; margin:34px 0 6px; }
+  .bar { height:5px; width:64px; background:var(--accent); margin:12px auto 20px; border-radius:3px; }
+  p { color:var(--dim); }
+  a.btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font-weight:700; padding:16px 28px; border-radius:14px; margin:14px 0 4px; font-size:1.1rem; }
+  a.btn.off { background:transparent; color:var(--dim); border:1px solid var(--line); pointer-events:none; }
+  ol, .card { text-align:left; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 16px 16px 40px; }
+  .card { padding:16px 18px; } li { margin:6px 0; } small a, .card a { color:var(--dim); }
+</style>
+</head>
+<body>
+<main>
+  <h1>KARTBRAVO</h1>
+  <div class="bar"></div>
+  <p>O KartBravo vai chegar na Google Play. Antes disso, a Play pede um teste fechado: um grupo de pilotos joga por 14 dias e conta o que achou. Quer correr antes de todo mundo?</p>
+
+  <h2>1. Entre no grupo de testadores</h2>
+  <p>O grupo é do Google Grupos. Entre com a conta Google que você usa no celular.</p>
+  <!-- DONO: troque o # pelo link do grupo (https://groups.google.com/g/...) -->
+  <a class="btn" data-link href="#">Entrar no grupo</a>
+
+  <h2>2. Ative o teste na Google Play</h2>
+  <p>Depois de entrar no grupo, abra este link no celular e toque em <strong>Tornar-se testador</strong>. Em seguida, instale o KartBravo pela Play.</p>
+  <!-- DONO: troque o # pelo link de participação do teste fechado (https://play.google.com/apps/testing/com.kartbravo.game) -->
+  <a class="btn" data-link href="#">Ativar o teste</a>
+
+  <h2>3. Jogue e deixe instalado por 14 dias</h2>
+  <ol>
+    <li>Jogue quando quiser. Não precisa jogar todo dia, mas deixe o app instalado até o fim do teste.</li>
+    <li>Achou um erro ou tem uma ideia? No jogo, use <strong>Ajustes › Enviar sugestão</strong> ou deixe sua opinião na página do teste na Play (só você e o desenvolvedor veem).</li>
+    <li>Quando o teste acabar, o jogo continua com você e passa a receber as atualizações normais da Play.</li>
+  </ol>
+
+  <h2>Antes de entrar</h2>
+  <div class="card">
+    <p>• O teste é para <strong>maiores de 18 anos</strong>. Quem tem menos pode jogar a versão do site com um responsável.</p>
+    <p>• Ao entrar no grupo, o desenvolvedor do KartBravo vê o e-mail da sua conta Google, porque é assim que o Google Grupos e o teste da Play funcionam. O e-mail é usado só para liberar o teste e avisar sobre ele. Não é vendido nem passado a ninguém, e é apagado quando você sair do grupo.</p>
+    <p>• Para sair, saia do grupo no Google Grupos e toque em <strong>Sair do programa</strong> no link do passo 2.</p>
+  </div>
+
+  <p><small><a href="index.html">Página do jogo</a> · <a href="privacidade.html">Política de privacidade</a></small></p>
+</main>
+<script>
+  // enquanto o link não estiver pronto, o botão aparece como "em breve" em vez de levar a lugar nenhum
+  document.querySelectorAll('a[data-link]').forEach(function (a) {
+    if (a.getAttribute('href') === '#') { a.classList.add('off'); a.textContent = a.textContent + ' (em breve)'; }
+  });
+</script>
+</body>
+</html>

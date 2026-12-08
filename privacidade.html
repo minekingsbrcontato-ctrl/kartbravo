@@ -50,7 +50,8 @@
     <tr><td>Apelido escolhido por você</td><td>Identificar você nas salas e, se permitir, no ranking</td><td>No celular; enviado aos jogadores da sala e, se permitir, ao ranking</td></tr>
     <tr><td>Perfil (cores do macacão, capacete, luvas), acertos do kart, recordes, número de corridas e vitórias</td><td>Funcionamento do jogo e ranking</td><td>No celular; números enviados ao ranking só se permitir</td></tr>
     <tr><td>Código do jogador (12 letras) e a chave digital que o gera</td><td>Separar sua linha no ranking das dos outros, adicionar amigos e assinar o que você publica, para ninguém se passar por você. É sorteado no celular; não identifica você nem o aparelho</td><td>A chave fica só no celular; o código vai junto com o que você publica. "Apagar meus dados" troca a chave e o código</td></tr>
-    <tr><td>Faixa de idade (18+ ou menos de 18)</td><td>Aplicar as proteções para menores</td><td>Só no celular</td></tr>
+    <tr><td>Faixa de idade (18 anos ou mais, 13 a 17 ou menos de 13), calculada pelo ano de nascimento que você digita</td><td>Aplicar as proteções para menores</td><td>Só no celular; o ano em si não é guardado</td></tr>
+    <tr><td>PIN do responsável (4 números)</td><td>Só o responsável libera e retira as funções pela internet de quem tem de 13 a 17 anos</td><td>Só no celular, guardado embaralhado (não dá para ler o PIN de volta)</td></tr>
     <tr><td>Voz (rádio)</td><td>Conversar com os pilotos da sala, só quando você liga o rádio</td><td>Transmitida ao vivo; <strong>não é gravada</strong> nem guardada</td></tr>
     <tr><td>Endereço de internet (IP) e porta</td><td>Ligar os celulares numa corrida pela internet (os aparelhos se ligam direto, sem servidor do jogo)</td><td>Vai <strong>cifrado</strong> pelos servidores públicos de salas (seção 4), só para quem entra com a senha ou o convite da sala; durante a corrida os pilotos da sala podem vê-lo. O jogo não guarda</td></tr>
     <tr><td>Posição do kart na pista</td><td>Mostrar seu kart aos outros pilotos durante a corrida</td><td>Transmitida ao vivo; não é guardada</td></tr>
@@ -73,12 +74,12 @@
     <li><strong>Bluetooth:</strong> só para corridas por Bluetooth com aparelhos pareados.</li>
     <li><strong>Internet e rede local:</strong> corridas em rede, ranking, visual online, estatísticas (se você permitir) e verificação de atualizações.</li>
     <li><strong>Galeria de fotos:</strong> só quando você escolhe uma imagem para o kart ou o piloto.</li>
-    <li><strong>Instalar atualizações:</strong> o jogo baixa a versão nova e abre o instalador do Android; quem confirma é você.</li>
+    <li><strong>Instalar atualizações</strong> (só na versão baixada do site; a versão da Google Play é atualizada pela própria loja e não pede esta permissão): o jogo baixa a versão nova e abre o instalador do Android; quem confirma é você.</li>
   </ul>
 
   <h2>4. Serviços de terceiros</h2>
   <ul>
-    <li><strong>Servidores públicos de mensagens (MQTT)</strong> — HiveMQ, Eclipse Mosquitto e EMQX: anunciam salas online, combinam a conexão entre celulares e guardam o ranking. Ficam fora do Brasil, e o que é enviado a eles pode ser visto por outros usuários desses servidores. Por isso o jogo só envia apelido, números de corrida, dados técnicos da sala, o visual do kart e do piloto, sugestões, denúncias e, se você permitir, estatísticas anônimas — nunca dados pessoais.</li>
+    <li><strong>Servidores públicos de mensagens (MQTT)</strong> — HiveMQ e EMQX: anunciam salas online, combinam a conexão entre celulares e guardam o ranking. Ficam fora do Brasil, e o que é enviado a eles pode ser visto por outros usuários desses servidores. Por isso o jogo só envia apelido, números de corrida, dados técnicos da sala, o visual do kart e do piloto, sugestões, denúncias e, se você permitir, estatísticas anônimas — nunca dados pessoais.</li>
     <li><strong>Google (STUN):</strong> informa ao seu celular o próprio endereço de internet para a corrida online.</li>
     <li><strong>GitHub:</strong> hospeda as atualizações e esta página. Ao baixar uma atualização, o GitHub recebe seu endereço de internet, como em qualquer site.</li>
   </ul>
@@ -92,9 +93,12 @@
   </ul>
 
   <h2>6. Crianças e adolescentes</h2>
-  <p>No primeiro acesso o jogo pergunta a faixa de idade. Para quem tem menos de 18 anos:</p>
+  <p>No primeiro acesso o jogo pergunta o ano de nascimento, sem sugerir resposta, e guarda só a faixa de idade. Para quem tem menos de 18 anos:</p>
   <ul>
-    <li>corridas pela internet, rádio com pilotos da internet, apelido no ranking global, imagens próprias de outros jogadores, trocas de peças e estatísticas de uso ficam bloqueados até que um responsável autorize; corridas por Wi-Fi e Bluetooth, com pessoas por perto, continuam liberadas;</li>
+    <li>corridas pela internet, rádio com pilotos da internet, apelido no ranking global, imagens próprias de outros jogadores, trocas de peças e estatísticas de uso ficam bloqueados; corridas por Wi-Fi e Bluetooth, com pessoas por perto, continuam liberadas;</li>
+    <li>de 13 a 17 anos, um responsável pode liberar essas funções criando um PIN de 4 números (com uma pergunta de conta antes, para quem cria ser um adulto). O PIN também é pedido para religar a autorização e para mudar a idade para 18 anos ou mais. Qualquer pessoa pode retirar a autorização sem o PIN;</li>
+    <li>menores de 13 anos jogam sem nada pela internet, mesmo com o responsável;</li>
+    <li>se o PIN for esquecido, "Apagar meus dados" zera tudo, inclusive o PIN;</li>
     <li>a sala criada por um menor não leva o apelido dele no nome;</li>
     <li>apelidos e nomes de sala com palavrões são trocados automaticamente;</li>
     <li>o jogo não tem compras nem anúncios. As caixas de sucata do Ferro-Velho são abertas só com pontos ganhos correndo ou com o presente do dia, nunca com dinheiro;</li>
@@ -115,7 +119,7 @@
   <p>Você pode confirmar quais dados existem, corrigir (trocar o apelido), retirar consentimentos e apagar tudo pelo próprio jogo. Para outros pedidos, use o contato da seção 1. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
 
   <h2>9. Segurança</h2>
-  <p>O jogo guarda o mínimo possível e não tem contas. Cada piloto recebe uma chave de sessão aleatória na sala, que impede outra pessoa de se passar por ele; salas fechadas usam senha de 6 números com limite de tentativas; a ligação com os servidores de salas é cifrada quando a rede permite. As atualizações só são baixadas do repositório oficial, são conferidas antes de instalar, e o Android só aceita a versão nova se ela tiver a mesma assinatura digital da instalada. Em corridas abertas com desconhecidos, não diga no rádio informações pessoais como nome completo, endereço ou escola. Tudo que chega de outros celulares (visual, imagens, tempos) é conferido antes de ser usado, e qualquer piloto pode ter as imagens denunciadas com um toque.</p>
+  <p>O jogo guarda o mínimo possível e não tem contas. Cada piloto recebe uma chave de sessão aleatória na sala, que impede outra pessoa de se passar por ele; salas fechadas usam senha de 6 números com limite de tentativas; a ligação com os servidores de salas é sempre cifrada (TLS): se a rede bloquear a conexão cifrada, as funções pela internet não abrem. As atualizações só são baixadas do repositório oficial, são conferidas antes de instalar, e o Android só aceita a versão nova se ela tiver a mesma assinatura digital da instalada. Em corridas abertas com desconhecidos, não diga no rádio informações pessoais como nome completo, endereço ou escola. Tudo que chega de outros celulares (visual, imagens, tempos) é conferido antes de ser usado, e qualquer piloto pode ter as imagens denunciadas com um toque.</p>
 
   <h2>10. Mudanças</h2>
   <p>Se esta política mudar, a data no topo será atualizada e o jogo avisará na tela de privacidade.</p>
