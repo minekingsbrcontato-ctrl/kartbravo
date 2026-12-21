@@ -23,14 +23,15 @@
 <main>
 <header>
   <h1>Política de Privacidade do KartBravo</h1>
-  <p class="sub">Versão de 8 de dezembro de 2026</p>
+  <p class="sub">Versão de 20 de dezembro de 2026</p>
 </header>
 
 <section class="resumo">
   <h2>Resumo</h2>
   <ul>
     <li>O KartBravo é um jogo de kart para celular, feito por um desenvolvedor independente no Brasil.</li>
-    <li>Não tem anúncios, não tem compras dentro do jogo e não vende nem compartilha dados para marketing.</li>
+    <li>Não vende nem compartilha dados para marketing.</li>
+    <li>Só na versão da Google Play, e só para maiores de 18 anos: compras opcionais (Pacote Apoiador e passe da temporada, só visuais) e vídeos com prêmio que passam apenas quando você toca em "ver vídeo". A versão baixada do site e a versão de computador não têm compras nem anúncios.</li>
     <li>Não pedimos nome real, e-mail, telefone, localização nem documentos.</li>
     <li>Seu perfil e seus recordes ficam guardados só no seu celular.</li>
     <li>Seu apelido só aparece no ranking global se você permitir. Para menores de 18 anos, essa opção começa desligada.</li>
@@ -66,7 +67,7 @@
     <tr><td>Ferro-Velho: tempo de volta e receita da montagem; trocas de peças</td><td>Ranking das montagens (só com o apelido no ranking ligado) e trocas combinadas entre amigos por código</td><td>No servidor público de mensagens</td></tr>
     <tr><td>Estatísticas de uso anônimas: código aleatório do aparelho, versão, modelo do celular, memória, tempo de jogo e em cada tela, modos, pistas e karts usados, FPS, presentes do dia recebidos</td><td>Saber o que melhorar primeiro (o que é mais usado, onde o jogo fica lento, quantos jogadores voltam). <strong>Só se você permitir</strong></td><td>No servidor público de mensagens. O código não tem ligação com o seu perfil, apelido ou ranking e é trocado se você retirar a permissão</td></tr>
   </table>
-  <p>O jogo não coleta localização, contatos, identificadores de publicidade nem dados pessoais. As fotos da galeria só são lidas quando você escolhe uma imagem para o kart ou o piloto.</p>
+  <p>O jogo não coleta localização, contatos nem dados pessoais. A única exceção é o identificador de publicidade do celular: só na versão da Google Play, e só para maiores de 18 anos, ele é lido pelo Google AdMob quando você pede um vídeo com prêmio (seção 4). A versão do site, a de computador e os perfis de menores não enviam esse identificador. As fotos da galeria só são lidas quando você escolhe uma imagem para o kart ou o piloto.</p>
 
   <h2>3. Permissões do celular</h2>
   <ul>
@@ -82,12 +83,14 @@
     <li><strong>Servidores públicos de mensagens (MQTT)</strong> — HiveMQ e EMQX: anunciam salas online, combinam a conexão entre celulares e guardam o ranking. Ficam fora do Brasil, e o que é enviado a eles pode ser visto por outros usuários desses servidores. Por isso o jogo só envia apelido, números de corrida, dados técnicos da sala, o visual do kart e do piloto, sugestões, denúncias e, se você permitir, estatísticas anônimas — nunca dados pessoais.</li>
     <li><strong>Google (STUN):</strong> informa ao seu celular o próprio endereço de internet para a corrida online.</li>
     <li><strong>GitHub:</strong> hospeda as atualizações e esta página. Ao baixar uma atualização, o GitHub recebe seu endereço de internet, como em qualquer site.</li>
+    <li><strong>Google Play (compras):</strong> só na versão da Play. O pagamento é feito inteiro pela Google Play; o jogo não vê dados de cartão nem de pagamento, só recebe a confirmação de qual item foi comprado, que fica guardada no celular.</li>
+    <li><strong>Google AdMob (vídeo com prêmio):</strong> só na versão da Play e só para maiores de 18 anos. A biblioteca do AdMob vem dentro do app da Play com a medição automática desligada; o jogo só pede vídeos ao Google quando um adulto abre uma tela com o botão de vídeo, e o vídeo só passa quando você toca nele. O Google recebe o identificador de publicidade do celular, o endereço de internet e dados técnicos do aparelho para mostrar o anúncio e medir se ele foi visto. Você pode zerar ou desligar o identificador de publicidade nos ajustes do Android. Política do Google: policies.google.com/technologies/ads.</li>
   </ul>
   <p>Isso envolve transferência internacional de dados (LGPD, art. 33), feita para executar o serviço que você pediu: jogar online.</p>
 
   <h2>5. Bases legais (LGPD)</h2>
   <ul>
-    <li>Execução do serviço pedido por você (jogar, corridas em rede, rádio): art. 7º, V.</li>
+    <li>Execução do serviço pedido por você (jogar, corridas em rede, rádio, compras na Play e o vídeo com prêmio que você pediu ao tocar no botão): art. 7º, V.</li>
     <li>Consentimento para aparecer no ranking global, para o rádio com pilotos da internet, para ver imagens próprias de outros jogadores e para as estatísticas de uso anônimas: art. 7º, I. Você pode retirar a qualquer momento em Ajustes › Privacidade.</li>
     <li>Para crianças e adolescentes, o tratamento segue o melhor interesse deles (art. 14) e o Estatuto Digital da Criança e do Adolescente (Lei 15.211/2025).</li>
   </ul>
@@ -101,7 +104,9 @@
     <li>se o PIN for esquecido, "Apagar meus dados" zera tudo, inclusive o PIN;</li>
     <li>a sala criada por um menor não leva o apelido dele no nome;</li>
     <li>apelidos e nomes de sala com palavrões são trocados automaticamente;</li>
-    <li>o jogo não tem compras nem anúncios. As caixas de sucata do Ferro-Velho são abertas só com pontos ganhos correndo ou com o presente do dia, nunca com dinheiro;</li>
+    <li>menores não veem loja nem anúncio, nem com o responsável, e o jogo não pede anúncios ao Google para eles. As caixas de sucata do Ferro-Velho são abertas só com pontos ganhos correndo, com o presente do dia ou com vídeo (só adultos, até 5 vídeos por dia e dentro do limite diário de sucata), nunca com dinheiro;</li>
+    <li>sem a autorização do responsável, também nas salas por Wi-Fi e Bluetooth o rádio fica desligado e o chat mostra só as frases prontas (“Boa corrida!”, “Mais uma?” e outras); mensagens escritas por outros pilotos não aparecem;</li>
+    <li>antes do primeiro multijogador, chat, rádio ou imagem da galeria, todo jogador lê e aceita as regras de conduta do jogo (respeito, nada de conteúdo impróprio, nada de dados pessoais, nada de trapaça), e pode denunciar e silenciar quem desrespeitar;</li>
     <li>o chat de texto da sala bloqueia telefone, endereço, e-mail e redes sociais antes de a mensagem sair do celular;</li>
     <li>qualquer piloto pode ser silenciado no rádio, dentro da sala, com um toque.</li>
   </ul>
